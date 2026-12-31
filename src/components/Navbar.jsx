@@ -49,7 +49,13 @@ function Navbar(){
           <a
             href="#admissions"
             className="hidden md:inline-flex items-center gap-2 bg-blue-900 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-800 transition"
-           >
+         onClick={()=>{
+            menuClose();
+            document.getElementById('admissions')?.scrollIntoView({
+               behavior:"smooth"
+            })
+
+         }}>
             Apply Now  
             <span>→</span>
           </a>
